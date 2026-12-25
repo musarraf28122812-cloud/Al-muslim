@@ -14,7 +14,8 @@ import React, { useState, useEffect, useRef, useMemo, useCallback } from 'react'
 
 // --- MODEL & STORAGE CONFIG ---
 // Note: Rotate this key in Google AI Studio and move to a backend proxy before public deployment.
-const GEMINI_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
+const DEFAULT_API_KEY = import.meta.env.VITE_GEMINI_API_KEY;
+
 
 const GEMINI_MODEL = 'gemini-3.5-flash-lite';
 const TTS_MODEL = 'gemini-3.8-flash-lite-tts';
